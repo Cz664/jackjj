@@ -1,0 +1,42 @@
+# 敏感配置文件
+.env
+*.env
+
+# 密钥和凭证
+loot.json
+harvested_keys.txt
+state.json
+
+# 日志文件
+*.log
+gateway_hunter.log
+
+# 数据库文件
+*.db
+hunter.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# 代理文件
+iproyal-proxies.csv
+
+# 报告目录
+reports/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store

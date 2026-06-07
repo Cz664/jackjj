@@ -1,0 +1,6 @@
+- [x] 重构 harvest_app.py 为子进程运行 gateway_hunter.py
+- [x] 实现可中断停止（SIGTERM -> SIGKILL）
+- [x] 将 /start 运行判定改为子进程存活状态
+- [x] 新增 /status 接口并前端轮询同步状态
+- [x] 修复前端 stop()：等待后端响应后更新 UI
+- [x] 重启并执行关键路径测试（/start -> /stop -> /status）
